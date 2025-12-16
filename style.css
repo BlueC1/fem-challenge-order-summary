@@ -1,0 +1,185 @@
+@font-face {
+  font-family: 'Red Hat Display';
+  font-weight: 500;
+  src: url(./fonts/red-hat-display-v21-latin-500.woff2) format(woff2);
+}
+
+@font-face {
+  font-family: 'Red Hat Display';
+  font-weight: 700;
+  src: url(./fonts/red-hat-display-v21-latin-700.woff2) format(woff2);
+}
+
+@font-face {
+  font-family: 'Red Hat Display';
+  font-weight: 900;
+  src: url(./fonts/red-hat-display-v21-latin-900.woff2) format(woff2);
+}
+
+:root{
+  --clr-gray-600: hsl(224, 23%, 55%);
+  --clr-blue-50: hsl(225, 100%, 98%);
+  --clr-blue-100: hsl(225, 100%, 94%);
+  --clr-blue-700: hsl(245, 75%, 52%);
+  --clr-blue-950: hsl(223, 47%, 23%);
+  --clr-purple-50: hsl(241, 88%, 74%);
+  --clr-white: #fff;
+  --shadow-button: 0 5px 10px 10px rgba(0, 0, 0, 0.089);
+  --shadow-card: 0 5px 10px 10px rgba(37, 37, 37, 0.048);
+}
+
+*,
+*::before,
+*::after{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: 'Red Hat Display', Arial, Helvetica, sans-serif;
+  background-color: var(--clr-blue-100);
+  text-align: center;
+  background-image: url(./images/pattern-background-mobile.svg);
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+.container{
+  background-color: var(--clr-white);
+  width: 90%;
+  max-width: 25rem;
+  margin: 5rem auto;
+  border-radius: 1.5rem;
+  box-shadow: 0 5px 10px 10px rgba(37, 37, 37, 0.048);
+}
+
+.hero-img{
+  width: 100%;
+  border-radius: 1.5rem 1.5rem 0 0;
+  margin-bottom: 1.5rem;
+}
+
+.intro{
+  padding: 0 2.5rem;
+}
+
+.intro h1{
+  color: var(--clr-blue-950);
+  font-weight: 900;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.intro p{
+  color: var(--clr-gray-600);
+  font-size: 1.2rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.price{
+  background-color: var(--clr-blue-50);
+  border-radius: 0.7rem;
+  padding: 1rem 1.5rem;
+  margin: 2rem 2rem;
+  display: flex;
+  align-items: center;
+}
+
+.plan{
+  display: flex;
+  flex-direction: column;
+  margin-right: 3rem;
+}
+
+.price img{
+  width: 4rem;
+  margin-right: 1rem;
+}
+
+.price h2{
+  color: var(--clr-blue-950);
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.price p{
+  color: var(--clr-gray-600);
+  font-weight: 700;
+}
+
+.price a{
+  color: var(--clr-blue-700);
+  font-weight: 900;
+}
+
+.price a:hover{
+  color: var(--clr-purple-50);
+  text-decoration: none;
+}
+
+button{
+  font-family: 'Red Hat Display';
+  font-size: 1.2rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.proceed{
+  width: 85%;
+  background-color: var(--clr-blue-700);
+  color: var(--clr-white);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-button);
+}
+
+.proceed:hover{
+  background-color: var(--clr-purple-50);
+}
+
+.cancel{
+  background-color: var(--clr-white);
+  color: var(--clr-gray-600);
+}
+
+.cancel:hover{
+  color: var(--clr-blue-950);
+}
+
+
+
+@media (min-width: 67em) {
+  body{
+    background-image: url(./images/pattern-background-desktop.svg);
+  }
+
+  .container{
+    max-width: 30rem;
+  }
+  
+  .hero-img{
+    margin-bottom: 3.5rem;
+  }
+
+  .intro{
+  padding: 0 3rem;
+}
+
+  .intro h1{
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+
+  .intro p{
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+
+  .plan{
+    margin-right: 7rem;
+  }
+}
